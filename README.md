@@ -1,5 +1,5 @@
 # html-basics
-Foundational web development practice covering core HTML structure, lists, and links.
+Foundational web development practice covering core HTML structure, lists,and links.
 
 ## Topics Covered
 - Headings (h1 tag) and paragraphs (p tag)
