@@ -6,4 +6,12 @@ ul{
 background-color:white;
 padding: 15px 25px;
 border:1px solid gray;
+} 
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+h1 {
+    color: #1a5f3f;
 }
